@@ -5,7 +5,7 @@
   <script>document.documentElement.className+=' js';</script>
   <!-- Google tag (gtag.js) -->
   <!-- gtag.js (serves AW + GA4 configs) is fetched after page load or on first interaction so it does not compete with the first paint; gtag() calls before that are queued in dataLayer -->
-  <script>(function(){var d=0,ev=['scroll','pointerdown','touchstart','keydown'];function l(){if(d)return;d=1;ev.forEach(function(e){removeEventListener(e,l,true)});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=AW-17623331117';document.head.appendChild(s);}ev.forEach(function(e){addEventListener(e,l,{capture:true,passive:true,once:true})});if(document.readyState==='complete')l();else addEventListener('load',l);})();</script>
+  <script>(function(){var d=0,ev=['scroll','pointerdown','touchstart','keydown'];function l(){if(d)return;d=1;ev.forEach(function(e){removeEventListener(e,l,true)});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=AW-17623331117';document.head.appendChild(s);}ev.forEach(function(e){addEventListener(e,l,{capture:true,passive:true,once:true})});function w(){var o;try{o=new PerformanceObserver(function(){o.disconnect();setTimeout(l,0)});o.observe({type:'paint',buffered:true})}catch(e){l()}setTimeout(l,3000)}if(document.readyState==='complete')w();else addEventListener('load',w);})();</script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-17623331117');</script>
   <!-- Google Analytics 4 (GA4) - added 2026-09-21 -->
   <script>
